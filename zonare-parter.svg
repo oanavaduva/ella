@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" font-family="Arial, sans-serif">
+  <rect width="900" height="600" fill="#faf7f2"/>
+
+  <!-- Title -->
+  <text x="450" y="30" text-anchor="middle" font-size="22" font-weight="bold" fill="#3a3a3a">PARTER — cca. 140 mp construiti</text>
+  <text x="450" y="52" text-anchor="middle" font-size="14" fill="#777">Contemporary Mediterranean Retreat — zonare functionala</text>
+
+  <!-- Building outline: 16m x 8.75m approx scale 1m=50px, offset 60,80 -->
+  <g stroke="#3a3a3a" stroke-width="3" fill="none">
+    <rect x="60" y="90" width="800" height="430" />
+  </g>
+
+  <!-- Orientation labels -->
+  <text x="20" y="305" font-size="16" font-weight="bold" fill="#0a6e8a" transform="rotate(-90 20,305)">MARE / PISCINA / APUS &#8592;</text>
+  <text x="880" y="305" font-size="16" font-weight="bold" fill="#7a8c3a" transform="rotate(90 880,305)">GRADINA &#8594;</text>
+
+  <!-- LIVING -->
+  <rect x="60" y="90" width="320" height="240" fill="#f3e9da" stroke="#b08d57" stroke-width="2"/>
+  <text x="220" y="195" text-anchor="middle" font-size="20" font-weight="bold" fill="#5a4528">LIVING</text>
+  <text x="220" y="218" text-anchor="middle" font-size="13" fill="#5a4528">~58 mp</text>
+  <text x="220" y="238" text-anchor="middle" font-size="12" fill="#5a4528">deschidere totala spre piscina si mare</text>
+  <text x="220" y="256" text-anchor="middle" font-size="12" fill="#5a4528">perdele vaporoase, canapele joase organice</text>
+
+  <!-- ARRIVAL / Entrance axis -->
+  <rect x="60" y="330" width="200" height="100" fill="#fffaf0" stroke="#b08d57" stroke-width="2" stroke-dasharray="5,4"/>
+  <text x="160" y="370" text-anchor="middle" font-size="15" font-weight="bold" fill="#5a4528">ARRIVAL</text>
+  <text x="160" y="390" text-anchor="middle" font-size="11" fill="#5a4528">intrare directa -&gt; living -&gt; piscina -&gt; mare</text>
+  <text x="160" y="406" text-anchor="middle" font-size="11" fill="#5a4528">(fara hol clasic)</text>
+
+  <!-- Pool terrace arrow -->
+  <line x1="60" y1="430" x2="60" y2="520" stroke="#0a6e8a" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="60" y="540" text-anchor="middle" font-size="12" fill="#0a6e8a">spre PISCINA</text>
+
+  <!-- DINING -->
+  <rect x="260" y="330" width="180" height="190" fill="#f7f1e6" stroke="#b08d57" stroke-width="2"/>
+  <text x="350" y="410" text-anchor="middle" font-size="18" font-weight="bold" fill="#5a4528">DINING</text>
+  <text x="350" y="430" text-anchor="middle" font-size="13" fill="#5a4528">~28 mp</text>
+  <text x="350" y="448" text-anchor="middle" font-size="12" fill="#5a4528">masa rotunda, 8 persoane</text>
+  <text x="350" y="466" text-anchor="middle" font-size="12" fill="#5a4528">vedere piscina + mare</text>
+
+  <!-- KITCHEN -->
+  <rect x="380" y="90" width="200" height="240" fill="#efe7da" stroke="#b08d57" stroke-width="2"/>
+  <text x="480" y="195" text-anchor="middle" font-size="18" font-weight="bold" fill="#5a4528">BUCATARIE</text>
+  <text x="480" y="216" text-anchor="middle" font-size="13" fill="#5a4528">~30 mp</text>
+  <text x="480" y="234" text-anchor="middle" font-size="12" fill="#5a4528">insula simpla, discreta</text>
+  <text x="480" y="252" text-anchor="middle" font-size="12" fill="#5a4528">fara scaune la insula</text>
+
+  <!-- WC SERVICIU -->
+  <rect x="440" y="330" width="80" height="80" fill="#e9e2d4" stroke="#b08d57" stroke-width="2"/>
+  <text x="480" y="370" text-anchor="middle" font-size="12" font-weight="bold" fill="#5a4528">WC</text>
+  <text x="480" y="386" text-anchor="middle" font-size="11" fill="#5a4528">serviciu</text>
+
+  <!-- Circulation / stairs -->
+  <rect x="520" y="330" width="60" height="190" fill="#e2dccd" stroke="#b08d57" stroke-width="2"/>
+  <text x="550" y="410" text-anchor="middle" font-size="12" font-weight="bold" fill="#5a4528" transform="rotate(-90 550,410)">SCARA / CIRCULATIE</text>
+
+  <!-- GARDEN SUITE -->
+  <rect x="580" y="90" width="280" height="430" fill="#eef0e2" stroke="#7a8c3a" stroke-width="2"/>
+  <text x="720" y="185" text-anchor="middle" font-size="20" font-weight="bold" fill="#4f5a26">GARDEN SUITE</text>
+  <text x="720" y="208" text-anchor="middle" font-size="13" fill="#4f5a26">~52 mp</text>
+  <text x="720" y="232" text-anchor="middle" font-size="12" fill="#4f5a26">dormitor + baie proprie</text>
+  <text x="720" y="250" text-anchor="middle" font-size="12" fill="#4f5a26">chicineta minimalista</text>
+  <text x="720" y="268" text-anchor="middle" font-size="12" fill="#4f5a26">masa rotunda 2p + canapea 2p</text>
+  <text x="720" y="290" text-anchor="middle" font-size="11" fill="#4f5a26" font-style="italic">acces dublu:</text>
+  <text x="720" y="306" text-anchor="middle" font-size="11" fill="#4f5a26" font-style="italic">- usa interioara spre vila</text>
+  <text x="720" y="322" text-anchor="middle" font-size="11" fill="#4f5a26" font-style="italic">- usa exterioara separata</text>
+
+  <!-- Garden Suite private terrace -->
+  <rect x="580" y="430" width="280" height="90" fill="#dfe6cf" stroke="#7a8c3a" stroke-width="2" stroke-dasharray="5,4"/>
+  <text x="720" y="465" text-anchor="middle" font-size="14" font-weight="bold" fill="#4f5a26">TERASA PRIVATA</text>
+  <text x="720" y="485" text-anchor="middle" font-size="11" fill="#4f5a26">vedere spre gradina (nu spre piscina)</text>
+  <text x="720" y="503" text-anchor="middle" font-size="11" fill="#4f5a26">"Garden Retreat"</text>
+
+  <!-- interior door indicator garden suite -->
+  <line x1="580" y1="280" x2="560" y2="280" stroke="#7a8c3a" stroke-width="3"/>
+  <text x="545" y="276" text-anchor="end" font-size="10" fill="#7a8c3a">acces vila</text>
+
+  <!-- exterior door indicator -->
+  <line x1="720" y1="430" x2="720" y2="450" stroke="#7a8c3a" stroke-width="3"/>
+
+  <!-- Pool terrace zone bottom -->
+  <rect x="60" y="520" width="500" height="60" fill="#dff0f5" stroke="#0a6e8a" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="310" y="555" text-anchor="middle" font-size="14" font-weight="bold" fill="#0a6e8a">TERASA / PISCINA / VEDERE MARE</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="5" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#0a6e8a"/>
+    </marker>
+  </defs>
+</svg>
