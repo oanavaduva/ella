@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="720" viewBox="0 0 1150 720" font-family="Arial, sans-serif">
+  <rect width="1150" height="720" fill="#faf7f2"/>
+  <text x="575" y="28" text-anchor="middle" font-size="22" font-weight="bold" fill="#3a3a3a">FATADA VEST — PRINCIPALA (spre piscina / mare)</text>
+  <text x="575" y="48" text-anchor="middle" font-size="13" fill="#777">18.00 m latime x 8.45 m inaltime la coama</text>
+
+  <!-- Ground -->
+  <line x1="40" y1="550" x2="1110" y2="550" stroke="#3a3a3a" stroke-width="2"/>
+
+  <!-- Roof gable-end triangular returns -->
+  <polygon points="75,215 100,215 100,127.5" fill="#a9744f" stroke="#3a3a3a" stroke-width="1.5"/>
+  <polygon points="1000,215 1025,215 1000,127.5" fill="#a9744f" stroke="#3a3a3a" stroke-width="1.5"/>
+
+  <!-- Roof slope band (visible roof plane facing viewer) -->
+  <rect x="75" y="127.5" width="950" height="87.5" fill="#caa37c" stroke="#3a3a3a" stroke-width="2"/>
+  <text x="575" y="178" text-anchor="middle" font-size="12" font-weight="bold" fill="#4a3522">ACOPERIS — tigla/tabla rustica, ton bronz-maro inchis</text>
+
+  <!-- Wall body: parter + etaj -->
+  <rect x="100" y="215" width="900" height="320" fill="#e8dcc8" stroke="#3a3a3a" stroke-width="2"/>
+  <!-- Mineral plaster greige label -->
+  <text x="575" y="240" text-anchor="middle" font-size="11" fill="#7a6a4f" font-style="italic">tencuiala minerala greige calda</text>
+
+  <!-- floor slab line -->
+  <line x1="100" y1="370" x2="1000" y2="370" stroke="#3a3a3a" stroke-width="1.5" stroke-dasharray="4,3"/>
+
+  <!-- Soclu travertin -->
+  <rect x="100" y="535" width="900" height="15" fill="#cdbfa0" stroke="#3a3a3a" stroke-width="1.5"/>
+  <text x="575" y="567" text-anchor="middle" font-size="11" fill="#7a6a4f">soclu travertin natural 0.30 m</text>
+
+  <!-- LIVING glazing parter x100-475 -->
+  <rect x="105" y="225" width="365" height="305" fill="#bcd6df" stroke="#5a4030" stroke-width="3" opacity="0.55"/>
+  <!-- mullions -->
+  <line x1="195" y1="225" x2="195" y2="530" stroke="#5a4030" stroke-width="2"/>
+  <line x1="290" y1="225" x2="290" y2="530" stroke="#5a4030" stroke-width="2"/>
+  <line x1="380" y1="225" x2="380" y2="530" stroke="#5a4030" stroke-width="2"/>
+  <text x="287" y="490" text-anchor="middle" font-size="11" fill="#2a4a55">usi glisante tamplarie aluminiu BRONZ INCHIS — h 3.00 m</text>
+
+  <!-- DINING/KITCHEN windows x475-700 -->
+  <rect x="500" y="280" width="80" height="180" fill="#bcd6df" stroke="#5a4030" stroke-width="2.5" opacity="0.55"/>
+  <rect x="610" y="280" width="80" height="180" fill="#bcd6df" stroke="#5a4030" stroke-width="2.5" opacity="0.55"/>
+  <text x="585" y="490" text-anchor="middle" font-size="10" fill="#2a4a55">ferestre verticale — dining / bucatarie</text>
+
+  <!-- CIRCULATION small window x700-775 -->
+  <rect x="715" y="320" width="45" height="100" fill="#bcd6df" stroke="#5a4030" stroke-width="2" opacity="0.55"/>
+
+  <!-- GARDEN SUITE arcade x775-1000 -->
+  <path d="M 800 530 L 800 380 A 50 50 0 0 1 900 380 L 900 530 Z" fill="#bcd6df" stroke="#5a4030" stroke-width="3" opacity="0.6"/>
+  <text x="850" y="555" text-anchor="middle" font-size="10" fill="#2a4a55">ARCADA MEDITERANEEANA — Garden Suite</text>
+  <rect x="920" y="320" width="60" height="100" fill="#bcd6df" stroke="#5a4030" stroke-width="2" opacity="0.55"/>
+
+  <!-- ETAJ windows -->
+  <!-- Loggia arcade (Suite1) x100-250 -->
+  <path d="M 110 370 L 110 250 A 65 65 0 0 1 240 250 L 240 370 Z" fill="#dff0f5" stroke="#5a4030" stroke-width="3" opacity="0.7"/>
+  <text x="175" y="345" text-anchor="middle" font-size="10" fill="#0a6e8a">LOGGIA</text>
+  <text x="175" y="200" text-anchor="middle" font-size="10" fill="#0a6e8a">arcada deschisa — Suita 1</text>
+
+  <!-- Suite2 window x500-750 -->
+  <rect x="585" y="245" width="80" height="110" fill="#bcd6df" stroke="#5a4030" stroke-width="2.5" opacity="0.55"/>
+  <text x="625" y="200" text-anchor="middle" font-size="10" fill="#5a4528">Suita 2</text>
+
+  <!-- Suite3 window x750-1000 -->
+  <rect x="870" y="245" width="80" height="110" fill="#bcd6df" stroke="#5a4030" stroke-width="2.5" opacity="0.55"/>
+  <text x="910" y="200" text-anchor="middle" font-size="10" fill="#5a4528">Suita 3</text>
+
+  <!-- DIMENSION overall length -->
+  <g stroke="#444" stroke-width="1">
+    <line x1="100" y1="100" x2="1000" y2="100"/>
+    <line x1="100" y1="95" x2="100" y2="215"/>
+    <line x1="1000" y1="95" x2="1000" y2="215"/>
+  </g>
+  <text x="575" y="92" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">18.00 m</text>
+
+  <!-- DIMENSION overall height -->
+  <g stroke="#0a6e8a" stroke-width="1">
+    <line x1="1040" y1="127.5" x2="1040" y2="550"/>
+    <line x1="1035" y1="127.5" x2="1045" y2="127.5"/>
+    <line x1="1035" y1="550" x2="1045" y2="550"/>
+  </g>
+  <text x="1075" y="340" text-anchor="middle" font-size="13" font-weight="bold" fill="#0a6e8a" transform="rotate(-90 1075,340)">8.45 m la coama</text>
+
+  <!-- Materials legend -->
+  <g font-size="12" fill="#444">
+    <text x="60" y="635" font-weight="bold" fill="#222">LEGENDA FINISAJE:</text>
+    <rect x="60" y="645" width="20" height="14" fill="#e8dcc8" stroke="#3a3a3a"/><text x="88" y="657">Tencuiala minerala greige calda — fatada principala</text>
+    <rect x="60" y="667" width="20" height="14" fill="#cdbfa0" stroke="#3a3a3a"/><text x="88" y="679">Soclu travertin natural</text>
+    <rect x="340" y="645" width="20" height="14" fill="#caa37c" stroke="#3a3a3a"/><text x="368" y="657">Acoperis doua ape — invelitoare tip tigla/tabla bronz-maro</text>
+    <rect x="340" y="667" width="20" height="14" fill="#bcd6df" stroke="#5a4030" stroke-width="2"/><text x="368" y="679">Tamplarie aluminiu BRONZ INCHIS (geam + arcade)</text>
+    <rect x="620" y="645" width="20" height="14" fill="#dff0f5" stroke="#5a4030" stroke-width="2"/><text x="648" y="657">Loggia / nise arcade — umbra, identitate mediteraneeana</text>
+  </g>
+</svg>

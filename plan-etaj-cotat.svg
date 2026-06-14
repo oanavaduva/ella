@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="640" viewBox="0 0 1100 640" font-family="Arial, sans-serif">
+  <rect width="1100" height="640" fill="#faf7f2"/>
+  <text x="550" y="28" text-anchor="middle" font-size="22" font-weight="bold" fill="#3a3a3a">PLAN ETAJ — COTAT (15.00 m interior + 3.00 m loggia x 7.50 m)</text>
+  <text x="550" y="48" text-anchor="middle" font-size="13" fill="#777">interior 112.5 mp + loggie acoperita 22.5 mp = 135 mp sub aceeasi streasina</text>
+
+  <!-- Building outline 900x375, same footprint as parter -->
+  <g stroke="#3a3a3a" stroke-width="3" fill="none">
+    <rect x="100" y="100" width="900" height="375"/>
+  </g>
+
+  <!-- Loggia: x 100-250 (3.00m), full depth -->
+  <rect x="100" y="100" width="150" height="375" fill="#dff0f5" stroke="#0a6e8a" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="175" y="270" text-anchor="middle" font-size="14" font-weight="bold" fill="#0a6e8a" transform="rotate(-90 175,270)">LOGGIA ACOPERITA</text>
+  <text x="175" y="300" text-anchor="middle" font-size="11" fill="#0a6e8a" transform="rotate(-90 175,300)">3.00 x 7.50 = 22.5 mp</text>
+
+  <!-- Suite 1: x 250-500 (5.00m) -->
+  <rect x="250" y="100" width="250" height="225" fill="#fffaf0" stroke="#b08d57" stroke-width="2"/>
+  <text x="375" y="195" text-anchor="middle" font-size="15" font-weight="bold" fill="#5a4528">SUITA 1 — Dormitor</text>
+  <text x="375" y="216" text-anchor="middle" font-size="11" fill="#5a4528">5.00 x 4.50 = 22.5 mp</text>
+  <text x="375" y="233" text-anchor="middle" font-size="10" fill="#5a4528" font-style="italic">acces direct spre loggia</text>
+
+  <rect x="250" y="325" width="250" height="75" fill="#e9e2d4" stroke="#b08d57" stroke-width="2"/>
+  <text x="375" y="368" text-anchor="middle" font-size="12" fill="#5a4528">Baie — 5.00 x 1.50 = 7.5 mp</text>
+
+  <rect x="250" y="400" width="250" height="75" fill="#e2dccd" stroke="#b08d57" stroke-width="2"/>
+  <text x="375" y="443" text-anchor="middle" font-size="12" fill="#5a4528">Dressing walk-in — 5.00 x 1.50 = 7.5 mp</text>
+
+  <!-- Suite 2: x 500-750 -->
+  <rect x="500" y="100" width="250" height="225" fill="#f3e9da" stroke="#b08d57" stroke-width="2"/>
+  <text x="625" y="195" text-anchor="middle" font-size="15" font-weight="bold" fill="#5a4528">SUITA 2 — Dormitor</text>
+  <text x="625" y="216" text-anchor="middle" font-size="11" fill="#5a4528">5.00 x 4.50 = 22.5 mp</text>
+
+  <rect x="500" y="325" width="250" height="75" fill="#e9e2d4" stroke="#b08d57" stroke-width="2"/>
+  <text x="625" y="368" text-anchor="middle" font-size="12" fill="#5a4528">Baie — 7.5 mp</text>
+
+  <rect x="500" y="400" width="250" height="75" fill="#e2dccd" stroke="#b08d57" stroke-width="2"/>
+  <text x="625" y="443" text-anchor="middle" font-size="12" fill="#5a4528">Dressing walk-in — 7.5 mp</text>
+
+  <!-- Suite 3: x 750-1000 -->
+  <rect x="750" y="100" width="250" height="225" fill="#f7f1e6" stroke="#b08d57" stroke-width="2"/>
+  <text x="875" y="195" text-anchor="middle" font-size="15" font-weight="bold" fill="#5a4528">SUITA 3 — Dormitor</text>
+  <text x="875" y="216" text-anchor="middle" font-size="11" fill="#5a4528">5.00 x 4.50 = 22.5 mp</text>
+
+  <rect x="750" y="325" width="250" height="75" fill="#e9e2d4" stroke="#b08d57" stroke-width="2"/>
+  <text x="875" y="368" text-anchor="middle" font-size="12" fill="#5a4528">Baie — 7.5 mp</text>
+
+  <rect x="750" y="400" width="250" height="75" fill="#e2dccd" stroke="#b08d57" stroke-width="2"/>
+  <text x="875" y="443" text-anchor="middle" font-size="12" fill="#5a4528">Dressing walk-in — 7.5 mp</text>
+
+  <!-- Orientation -->
+  <text x="50" y="290" font-size="14" font-weight="bold" fill="#0a6e8a" transform="rotate(-90 50,290)">SPRE MARE / APUS (V)</text>
+  <text x="1060" y="290" font-size="14" font-weight="bold" fill="#7a8c3a" transform="rotate(90 1060,290)">SPRE GRADINA (E)</text>
+
+  <!-- DIMENSION LINE - overall length -->
+  <g stroke="#444" stroke-width="1">
+    <line x1="100" y1="80" x2="1000" y2="80"/>
+    <line x1="100" y1="74" x2="100" y2="100"/>
+    <line x1="1000" y1="74" x2="1000" y2="100"/>
+  </g>
+  <text x="550" y="72" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">18.00 m (acoperit, incl. loggia)</text>
+
+  <!-- DIMENSION LINE - segments -->
+  <g stroke="#888" stroke-width="1">
+    <line x1="100" y1="495" x2="250" y2="495"/>
+    <line x1="250" y1="495" x2="500" y2="495"/>
+    <line x1="500" y1="495" x2="750" y2="495"/>
+    <line x1="750" y1="495" x2="1000" y2="495"/>
+    <line x1="100" y1="488" x2="100" y2="495"/>
+    <line x1="250" y1="488" x2="250" y2="495"/>
+    <line x1="500" y1="488" x2="500" y2="495"/>
+    <line x1="750" y1="488" x2="750" y2="495"/>
+    <line x1="1000" y1="488" x2="1000" y2="495"/>
+  </g>
+  <text x="175" y="512" text-anchor="middle" font-size="12" fill="#222">3.00</text>
+  <text x="375" y="512" text-anchor="middle" font-size="12" fill="#222">5.00</text>
+  <text x="625" y="512" text-anchor="middle" font-size="12" fill="#222">5.00</text>
+  <text x="875" y="512" text-anchor="middle" font-size="12" fill="#222">5.00</text>
+
+  <!-- DIMENSION LINE - depth -->
+  <g stroke="#444" stroke-width="1">
+    <line x1="75" y1="100" x2="75" y2="475"/>
+    <line x1="69" y1="100" x2="100" y2="100"/>
+    <line x1="69" y1="475" x2="100" y2="475"/>
+  </g>
+  <text x="60" y="290" text-anchor="middle" font-size="13" font-weight="bold" fill="#222" transform="rotate(-90 60,290)">7.50 m</text>
+
+  <text x="550" y="600" text-anchor="middle" font-size="11" fill="#999" font-style="italic">Loggia se afla deasupra zonei Living (parter) — acces din Suita 1, arcada spre mare</text>
+  <text x="550" y="620" text-anchor="middle" font-size="11" fill="#999">H interior etaj = 2.80 m (h structura 3.10 m) — cele 3 suite identice, fara hierarhie</text>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="720" viewBox="0 0 800 720" font-family="Arial, sans-serif">
+  <rect width="800" height="720" fill="#faf7f2"/>
+  <text x="400" y="28" text-anchor="middle" font-size="22" font-weight="bold" fill="#3a3a3a">FATADA SUD — INTRARE (capat Garden Suite)</text>
+  <text x="400" y="48" text-anchor="middle" font-size="13" fill="#777">7.50 m latime x 8.45 m inaltime la coama</text>
+
+  <!-- Ground -->
+  <line x1="80" y1="550" x2="720" y2="550" stroke="#3a3a3a" stroke-width="2"/>
+
+  <!-- Roof gable triangle -->
+  <polygon points="125,215 550,215 337.5,127.5" fill="#caa37c" stroke="#3a3a3a" stroke-width="2"/>
+  <text x="337.5" y="180" text-anchor="middle" font-size="11" font-weight="bold" fill="#4a3522">fronton acoperis — doua ape</text>
+
+  <!-- Wall body -->
+  <rect x="150" y="215" width="375" height="320" fill="#e8dcc8" stroke="#3a3a3a" stroke-width="2"/>
+
+  <!-- floor slab line -->
+  <line x1="150" y1="370" x2="525" y2="370" stroke="#3a3a3a" stroke-width="1.5" stroke-dasharray="4,3"/>
+
+  <!-- Soclu -->
+  <rect x="150" y="535" width="375" height="15" fill="#cdbfa0" stroke="#3a3a3a" stroke-width="1.5"/>
+  <text x="337.5" y="567" text-anchor="middle" font-size="11" fill="#7a6a4f">soclu travertin 0.30 m</text>
+
+  <!-- Main entrance arcade (centered, Living arrival) -->
+  <path d="M 260 530 L 260 330 A 75 75 0 0 1 410 330 L 410 530 Z" fill="#bcd6df" stroke="#5a4030" stroke-width="3" opacity="0.6"/>
+  <line x1="335" y1="330" x2="335" y2="530" stroke="#5a4030" stroke-width="2" opacity="0.7"/>
+  <text x="335" y="555" text-anchor="middle" font-size="11" fill="#2a4a55">ARCADA INTRARE PRINCIPALA (Arrival)</text>
+
+  <!-- Garden Suite separate exterior door -->
+  <rect x="170" y="430" width="55" height="100" fill="#bcd6df" stroke="#5a4030" stroke-width="2.5" opacity="0.6"/>
+  <text x="197" y="555" text-anchor="middle" font-size="9" fill="#2a4a55">acces separat</text>
+  <text x="197" y="568" text-anchor="middle" font-size="9" fill="#2a4a55">Garden Suite</text>
+
+  <!-- Etaj window (suite end) -->
+  <rect x="305" y="245" width="60" height="100" fill="#bcd6df" stroke="#5a4030" stroke-width="2.5" opacity="0.55"/>
+
+  <!-- small high window for garden suite bathroom -->
+  <rect x="460" y="260" width="40" height="60" fill="#bcd6df" stroke="#5a4030" stroke-width="2" opacity="0.5"/>
+
+  <!-- DIMENSION overall width -->
+  <g stroke="#444" stroke-width="1">
+    <line x1="150" y1="100" x2="525" y2="100"/>
+    <line x1="150" y1="95" x2="150" y2="215"/>
+    <line x1="525" y1="95" x2="525" y2="215"/>
+  </g>
+  <text x="337.5" y="92" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">7.50 m</text>
+
+  <!-- DIMENSION overall height -->
+  <g stroke="#0a6e8a" stroke-width="1">
+    <line x1="600" y1="127.5" x2="600" y2="550"/>
+    <line x1="595" y1="127.5" x2="605" y2="127.5"/>
+    <line x1="595" y1="550" x2="605" y2="550"/>
+  </g>
+  <text x="635" y="340" text-anchor="middle" font-size="13" font-weight="bold" fill="#0a6e8a" transform="rotate(-90 635,340)">8.45 m la coama</text>
+
+  <!-- Materials legend -->
+  <g font-size="12" fill="#444">
+    <text x="100" y="635" font-weight="bold" fill="#222">FINISAJE:</text>
+    <rect x="100" y="645" width="20" height="14" fill="#e8dcc8" stroke="#3a3a3a"/><text x="128" y="657">Tencuiala minerala greige calda</text>
+    <rect x="100" y="667" width="20" height="14" fill="#caa37c" stroke="#3a3a3a"/><text x="128" y="679">Acoperis doua ape, invelitoare bronz-maro</text>
+    <rect x="400" y="645" width="20" height="14" fill="#bcd6df" stroke="#5a4030" stroke-width="2"/><text x="428" y="657">Tamplarie/arcade aluminiu bronz inchis</text>
+    <rect x="400" y="667" width="20" height="14" fill="#cdbfa0" stroke="#3a3a3a"/><text x="428" y="679">Soclu travertin natural</text>
+  </g>
+</svg>
